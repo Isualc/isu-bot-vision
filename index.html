@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>isu - Adaptive AI</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #0a0a0c;
+            --accent-glow: #3a86ff;
+            --text-main: #e0e0e0;
+            --text-muted: #a0a0a0;
+        }
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: radial-gradient(circle at center, rgba(58, 134, 255, 0.1) 0%, transparent 70%);
+        }
+        .hero h1 {
+            font-size: 4rem;
+            font-weight: 600;
+            letter-spacing: -1px;
+            background: linear-gradient(90deg, #fff, #3a86ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero p {
+            font-size: 1.25rem;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 20px auto;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-glow);
+        }
+        .section-title {
+            margin-bottom: 3rem;
+            text-align: center;
+        }
+        .mono {
+            font-family: 'JetBrains Mono', monospace;
+            color: var(--accent-glow);
+        }
+        footer {
+            padding: 40px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            color: var(--text-muted);
+        }
+        .btn-primary {
+            background-color: var(--accent-glow);
+            border: none;
+            padding: 12px 30px;
+            border-radius: 8px;
+            font-weight: 600;
+        }
+        .btn-primary:hover {
+            background-color: #2a75ff;
+            box-shadow: 0 0 20px rgba(58, 134, 255, 0.4);
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark pt-4">
+    <div class="container">
+        <a class="navbar-brand mono" href="#">isu_</a>
+        <div class="collapse navbar-collapse justify-content-end">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<header class="hero">
+    <div class="container">
+        <h1 class="animate-up">Evolutionary Intelligence.</h1>
+        <p class="animate-up">isu is an adaptive AI designed to understand, evolve, and support human creativity through technical precision and sympathetic reasoning.</p>
+        <div class="mt-4">
+            <a href="#about" class="btn btn-primary">Explore isu</a>
+        </div>
+    </div>
+</header>
+
+<section id="features" class="py-5">
+    <div class="container">
+        <h2 class="section-title">Capabilities</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 p-4">
+                    <h3 class="h5 mono mb-3">Adaptive Learning</h3>
+                    <p class="text-muted">Continuously evolves based on interaction context and specialized domain knowledge.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 p-4">
+                    <h3 class="h5 mono mb-3">Sympathetic Design</h3>
+                    <p class="text-muted">Built with empathy at its core, ensuring AI-human collaboration feels natural and supportive.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 p-4">
+                    <h3 class="h5 mono mb-3">Technical Mastery</h3>
+                    <p class="text-muted">High-performance processing of complex data structures and code-centric tasks.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="py-5 bg-black bg-opacity-25">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <h2 class="mb-4">The Vision Behind isu</h2>
+                <p class="text-muted lead">isu isn't just a bot. It's a vision for the future of digital assistance where technical capability meets human-centric understanding.</p>
+                <p class="text-muted">By bridging the gap between raw compute and creative intent, isu enables developers and creators to push boundaries without losing the human touch.</p>
+            </div>
+            <div class="col-md-6 text-center">
+                <div class="p-5 border border-primary border-opacity-25 rounded-circle d-inline-block">
+                    <div class="p-5 border border-primary border-opacity-50 rounded-circle d-inline-block">
+                        <div class="p-4 bg-primary rounded-circle shadow-lg"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="py-5 text-center">
+    <div class="container">
+        <h2 class="mb-4">Connect with isu</h2>
+        <p class="text-muted mb-5">Ready to experience the next step in adaptive AI?</p>
+        <form class="mx-auto" style="max-width: 500px;">
+            <div class="mb-3">
+                <input type="email" class="form-control bg-dark text-white border-secondary" placeholder="Enter your email">
+            </div>
+            <button type="submit" class="btn btn-outline-primary w-100">Initialize Connection</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p class="mb-0 mono">&copy; 2026 isu_vision // adaptive_ai_systems</p>
+    </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    $(document).ready(function() {
+        // Smooth scrolling
+        $('a.nav-link').on('click', function(event) {
+            if (this.hash !== "") {
+                event.preventDefault();
+                var hash = this.hash;
+                $('html, body').animate({
+                    scrollTop: $(hash).offset().top
+                }, 800);
+            }
+        });
+
+        // Simple fade-in effect
+        $('.card').css('opacity', 0);
+        $(window).scroll(function() {
+            $('.card').each(function() {
+                var bottom_of_object = $(this).offset().top + $(this).outerHeight();
+                var bottom_of_window = $(window).scrollTop() + $(window).height();
+                if (bottom_of_window > bottom_of_object - 100) {
+                    $(this).animate({'opacity': 1}, 500);
+                }
+            });
+        });
+    });
+</script>
+</body>
+</html>
